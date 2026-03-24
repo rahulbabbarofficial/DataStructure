@@ -1,0 +1,8 @@
+1. Rotate a given No. by 180 degree, and check whether that no is same or not.
+e.g. 8 -> 8 : same,  6 -> 9 : not same, 101 -> same, 189 -> 681 : not same.
+
+2. Find the closest palindrome of given no.
+    e.g.    112 -> all closest palindrome, 111, 99, 101, 121 -> closest is 111
+            the difference should be minimum.
+
+            1234 -> 1221 is the closest palindrome
