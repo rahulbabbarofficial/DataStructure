@@ -4,7 +4,7 @@
             the difference should be minimum.
 
             1234 -> 1221 is the closest palindrome
- */
+ */Logic12
  /*
     Solution: Brute Force
         No. 112

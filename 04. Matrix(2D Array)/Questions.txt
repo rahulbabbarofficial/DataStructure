@@ -1,0 +1,10 @@
+1. Toeplitz Matrix
+   Given an m x n matrix, return true if the matrix is Toeplitz. Otherwise, return false.
+   A matrix is Toeplitz if every diagonal from top-left to bottom-right has the same elements.
+   [7  1  2  3  4  5  6]
+   [6  7  1  2  3  4  5]
+   [5  6  7  1  2  3  4]
+2. Print Spiral Matrix (https://leetcode.com/problems/spiral-matrix/)
+3. Fill n x n matrix in spiral format
+4. Fill in Spiral order from given row and column. (https://leetcode.com/problems/spiral-matrix-iii/)
+5.

@@ -1,0 +1,9 @@
+Set : unique elements
+      sorted set has unique and sorted
+Map: key value pair
+FrequencyMap :
+
+1. Contains Duplicate
+2. 349. Intersection of Two Arrays (https://leetcode.com/problems/intersection-of-two-arrays/) (Two pointers still unresolved)
+3. 771. Jewels and stones. (https://leetcode.com/problems/jewels-and-stones/)
+4. 268. Missing Number. (https://leetcode.com/problems/missing-number/)
